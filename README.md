@@ -1,4 +1,4 @@
-<h1 align="center"><a href="https://arxiv.org/abs/2612.11311">Motion Prior Conditioning for Visual Trajectory Forecasting</a></h1>
+<h1 align="center">Motion Prior Conditioning for Visual Trajectory Forecasting</h1>
 
 <p align="center">
   <a href="https://arxiv.org/pdf/2612.11311"><img src="https://img.shields.io/badge/Paper-AAAI27-purple" alt="Paper PDF — AAAI 2027"></a>
