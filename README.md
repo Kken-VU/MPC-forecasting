@@ -43,7 +43,9 @@ Dependencies are compatibility bounds, not a claim of full validation across eve
 
 ## Model preparation
 
-This source package does **not** bundle model weights or datasets; public weight downloads are not yet provided. Prepare the MPC weights and, optionally, the retrained baseline weights in separate run directories:
+Download the **[MPC and baseline weights from Google Drive](https://drive.google.com/drive/folders/1WHvWbUtv5vPjW2tDseLI3cjZOe8KKXRM?usp=drive_link)**. The download contains MPC (`checkpoint.pt`, approximately **2.65 GB**) and the matched baseline (`myriad.pt`, approximately **2.61 GB**), together with their configurations and SHA-256 checksums.
+
+Copy the downloaded `mpc/` and, optionally, `baseline/` directories into this repository's `checkpoints/` directory, preserving the layout:
 
 ```text
 checkpoints/
@@ -57,9 +59,9 @@ checkpoints/
         └── myriad.pt
 ```
 
-Copy `configs/mpc_main.json` to `checkpoints/mpc/config.json`. For the optional baseline, copy `configs/baseline.json` to `checkpoints/baseline/config.json` and save the corresponding retrained baseline weights as `myriad.pt`.
+Keep each downloaded `config.json` with its corresponding weights. Both files retain all model parameters from the checkpoints used for the reference results, without changing their values or precision. Optimizer and scheduler states are excluded; use these weights for prediction and evaluation, or as initialization for fine-tuning. Resuming the original training state requires a full training checkpoint.
 
-The baseline weights must match the retrained model used for the reference results below; an upstream pretrained model is not interchangeable with this baseline. The configuration is required for both models. Load only trusted checkpoints, since the loader also supports full training-state files.
+To check download integrity, run `sha256sum -c SHA256SUMS` from the downloaded folder before copying it; on macOS, use `shasum -a 256 -c SHA256SUMS`. Datasets are provided separately by their respective sources.
 
 ## Predict your own motion
 
