@@ -162,19 +162,3 @@ See the [training and evaluation guide](docs/reproduction.md) for data preparati
 ## Acknowledgements and citation
 
 We thank the **MYRIAD** and **Flow Poke Transformer** authors for openly sharing their code and research resources. Their model, training infrastructure and evaluation pipeline provide the foundation of this implementation. We retain their attribution and encourage readers to explore and cite the original work.
-
-```bibtex
-@inproceedings{baumann2026envisioning,
-  title={Envisioning the Future, One Step at a Time},
-  author={Stefan Andreas Baumann and Jannik Wiese and Tommaso Martorella and Mahdi M. Kalayeh and Bj{\"o}rn Ommer},
-  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
-  year={2026}
-}
-
-@inproceedings{baumann2025whatif,
-  title={What If: Understanding Motion Through Sparse Interactions},
-  author={Stefan Andreas Baumann and Nick Stracke and Timy Phan and Bj{\"o}rn Ommer},
-  booktitle={Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
-  year={2025}
-}
-```
