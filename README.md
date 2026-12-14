@@ -164,3 +164,17 @@ See the [training and evaluation guide](docs/reproduction.md) for data preparati
 ## Acknowledgements
 
 We thank the **MYRIAD** and **Flow Poke Transformer** authors for openly sharing their code and research resources. Their model, training infrastructure and evaluation pipeline provide the foundation of this implementation. We retain their attribution and encourage readers to explore and cite the original work.
+
+## Citation
+
+If you find this work useful, please cite:
+
+```bibtex
+@inproceedings{zhang2027motion,
+  title={Motion Prior Conditioning for Visual Trajectory Forecasting},
+  author={Zhang, Jingxi and Wang, Lei and Gao, Yongsheng and Zhou, Jun},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  year={2027},
+  url={https://arxiv.org/abs/2612.11311}
+}
+```
