@@ -159,6 +159,6 @@ These values were recomputed from archived evaluation outputs, **not obtained by
 
 See the [training and evaluation guide](docs/reproduction.md) for data preparation, dataset adaptation and execution checks.
 
-## Acknowledgements and citation
+## Acknowledgements
 
 We thank the **MYRIAD** and **Flow Poke Transformer** authors for openly sharing their code and research resources. Their model, training infrastructure and evaluation pipeline provide the foundation of this implementation. We retain their attribution and encourage readers to explore and cite the original work.
