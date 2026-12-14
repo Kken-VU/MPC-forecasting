@@ -1,0 +1,16 @@
+torch>=2.6
+torchvision>=0.21
+transformers>=5.8,<6
+einops>=0.8
+jaxtyping>=0.2
+tqdm>=4.66
+click>=8.1
+numpy>=1.24
+pandas>=2
+Pillow>=10
+matplotlib>=3.8
+av>=12
+webdataset>=1.0
+omegaconf>=2.3
+opencv-python-headless>=4.8
+mediapy>=1.2

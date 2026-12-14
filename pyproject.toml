@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "motion-prior-conditioning"
+version = "0.1.0"
+description = "Motion Prior Conditioning for Visual Trajectory Forecasting"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = "requirements.txt"}
+
+[tool.setuptools.packages.find]
+include = ["mpc*"]
+
+[project.optional-dependencies]
+train = ["wandb"]

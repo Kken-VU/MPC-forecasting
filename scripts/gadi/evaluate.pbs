@@ -1,0 +1,15 @@
+#!/bin/bash
+#PBS -N mpc_eval
+#PBS -q gpuvolta
+#PBS -l walltime=04:00:00,ncpus=12,ngpus=1,mem=64GB
+#PBS -j oe
+set -euo pipefail
+: "${MPC_REPO:?Set MPC_REPO}"
+: "${MPC_DATA_ROOT:?Set MPC_DATA_ROOT}"
+: "${MPC_CHECKPOINT:?Set MPC_CHECKPOINT}"
+: "${MPC_OUTPUT:?Set MPC_OUTPUT}"
+cd "$MPC_REPO"
+python evaluate.py --data-root "$MPC_DATA_ROOT" \
+  --dataset-name "${MPC_DATASET:-owm}" --ckpt-path "$MPC_CHECKPOINT" \
+  --out-path "$MPC_OUTPUT" --ensemble-size 5 --ensemble-batch-size 5 \
+  --flow-taylor-order 1

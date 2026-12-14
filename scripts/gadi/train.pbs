@@ -1,0 +1,15 @@
+#!/bin/bash
+#PBS -N mpc_train
+#PBS -q gpuvolta
+#PBS -l walltime=16:00:00,ncpus=48,ngpus=4,mem=128GB
+#PBS -j oe
+set -euo pipefail
+: "${MPC_REPO:?Set MPC_REPO to the release directory}"
+: "${MPC_STATIC_SHARDS:?Set MPC_STATIC_SHARDS}"
+: "${MPC_MOTION_SHARDS:?Set MPC_MOTION_SHARDS}"
+: "${MPC_OUTPUT:?Set MPC_OUTPUT}"
+cd "$MPC_REPO"
+torchrun --standalone --nnodes=1 --nproc-per-node=4 \
+  train.py --config configs/mpc_main.json mpc \
+  --tar-base "$MPC_STATIC_SHARDS" --tar-base "$MPC_MOTION_SHARDS" \
+  --out-dir "$MPC_OUTPUT"
