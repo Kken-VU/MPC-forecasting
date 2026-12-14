@@ -17,6 +17,8 @@ MPC studies how spatial motion priors can guide visual trajectory forecasting. I
 
 **Where is the motion?** The initial image is followed by learned prior maps (top) and reference temporal-change maps (bottom), at timesteps 5, 10, …, 40. This diagnostic uses observations and tracked motion at each displayed timestep; it illustrates the learned estimator rather than an autonomous future rollout. Click either image to view it at full resolution.
 
+## Architecture
+
 <p align="center">
   <a href="assets/architecture.png"><img src="assets/architecture.png" width="49%" alt="Motion prior estimation and conditioning within an autoregressive trajectory forecasting architecture."></a>
 </p>
