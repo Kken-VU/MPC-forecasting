@@ -59,7 +59,7 @@ checkpoints/
         └── myriad.pt
 ```
 
-Keep each downloaded `config.json` with its corresponding weights. Both files retain all model parameters from the checkpoints used for the reference results, without changing their values or precision. Optimizer and scheduler states are excluded; use these weights for prediction and evaluation, or as initialization for fine-tuning. Resuming the original training state requires a full training checkpoint.
+Keep each downloaded `config.json` with its corresponding weights. Optimizer and scheduler states are excluded; use these weights for prediction and evaluation, or as initialization for fine-tuning. Resuming the original training state requires a full training checkpoint.
 
 To check download integrity, run `sha256sum -c SHA256SUMS` from the downloaded folder before copying it; on macOS, use `shasum -a 256 -c SHA256SUMS`. Datasets are provided separately by their respective sources.
 
