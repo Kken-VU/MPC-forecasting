@@ -13,10 +13,13 @@ MPC studies how spatial motion priors can guide visual trajectory forecasting. I
 
 <p align="center">
   <a href="assets/motion_insights.png"><img src="assets/motion_insights.png" width="49%" alt="Initial observation, learned motion-prior maps and reference temporal-change maps across time."></a>
-  <a href="assets/architecture.png"><img src="assets/architecture.png" width="49%" alt="Motion prior estimation and conditioning within an autoregressive trajectory forecasting architecture."></a>
 </p>
 
-**Where is the motion?** In the left panel, the initial image is followed by learned prior maps (top) and reference temporal-change maps (bottom), at timesteps 5, 10, …, 40. This diagnostic uses observations and tracked motion at each displayed timestep; it illustrates the learned estimator rather than an autonomous future rollout. The right panel shows the MPC architecture. Click either image to view it at full resolution.
+**Where is the motion?** The initial image is followed by learned prior maps (top) and reference temporal-change maps (bottom), at timesteps 5, 10, …, 40. This diagnostic uses observations and tracked motion at each displayed timestep; it illustrates the learned estimator rather than an autonomous future rollout. Click either image to view it at full resolution.
+
+<p align="center">
+  <a href="assets/architecture.png"><img src="assets/architecture.png" width="49%" alt="Motion prior estimation and conditioning within an autoregressive trajectory forecasting architecture."></a>
+</p>
 
 MPC builds on a simple insight: **before predicting where a point will move next, the model should explicitly consider how motion-relevant its current spatial context is.** It combines scene appearance with observed point displacements to estimate spatial motion relevance, then uses that prior to condition the representations used for trajectory forecasting. This makes motion relevance an explicit cue for learning from limited training data.
 
